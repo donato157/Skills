@@ -5,7 +5,7 @@ description: Mandatory compatibility gate for every Blender task in this project
 
 # Blender 3.3 compatibility gate
 
-This project uses Blender 3.3. Before every Blender task, read the repository-root `BLENDER-3.3-COMPATIBILITY.md`.
+This project uses Blender 3.3. At the start of a Blender objective, read (or reuse already loaded) the repository-root `BLENDER-3.3-COMPATIBILITY.md`.
 
 Rules:
 1. Probe the actual Blender executable/session; do not rely only on memory or a skill's stated version.
@@ -17,3 +17,5 @@ Rules:
 7. If the feature is absent, propose a real 3.3 alternative or report that it cannot be done in 3.3.
 8. No destructive operations without a backup and a clearly scoped target.
 9. Report whether validation was static, a probe, a minimal test scene, or a full user-project test. Never claim an unrun test passed.
+
+Reuse the verified compatibility context for subsequent steps in the same Blender session and file. Re-probe when the session, file, version, or relevant capability changes, and inspect each new API before use. Do not repeat an identical probe or screenshot solely because a follow-up or MCP result arrived.

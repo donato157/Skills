@@ -1,19 +1,26 @@
 # Project-wide agent instructions — Roblox + Blender
 
-## Mandatory skill preflight
+## Task-scoped skill selection and execution discipline
 
-Before every task:
-1. Read `SKILLS-ROUTER.md` and `SKILLS-CATALOG.md`.
-2. Identify the task domain: Roblox implementation, Roblox production/design, Blender asset work, or cross-engine game-design principles.
-3. Select the smallest non-redundant set of skills: one primary skill plus only necessary companions.
-4. Read each selected `SKILL.md` completely and then the relevant references.
-5. If a selected skill points to an upstream file, read it as specified by its project adapter.
-6. Report the selected skills briefly. If a source or reference is inaccessible, say so; do not claim to have read it.
-7. Do not load all skills on every request.
+A task is a single user objective, not each message, tool call, MCP result, screenshot, or implementation stage. Follow-up messages, tool results, automatic resends, and corrections that continue the same objective belong to the same task.
+
+1. At the start of a substantial technical or design task, consult the relevant sections of the router/catalog (reuse current context when already available). Select the smallest useful set, normally one primary skill and only indispensable companions. Do not load the entire library or a whole consolidated reference bundle.
+2. Read the selected SKILL.md files once, plus only necessary references. Record a compact working context: objective, selected skills, loaded references, relevant constraints, and next step. Briefly announce the selection once.
+3. Continue executing with that context through all steps, tool responses and user follow-ups. Do not restart preflight, reread unchanged skills, reselect skills, or repeat completed inspections merely because a new message arrived.
+4. Reopen only the relevant material when the objective/domain materially changes, a new capability is genuinely needed, instructions changed, essential context is unavailable, or a specific uncertainty cannot be resolved from the current context. Simple questions, status checks and minor corrections do not require a new preflight.
+5. Preserve safety and correctness: repeat a runtime probe if the session/file/version changes or evidence becomes stale; validate new APIs before using them. Do not skip necessary verification or invent results.
+
+## Execution and anti-loop rules
+
+- Inspect once, then act. Use actual tool results as evidence; never request another identical screenshot or scene query without a concrete new question or a change to verify.
+- Prefer meaningful work batches followed by targeted checks. Take screenshots at useful milestones or to diagnose a specific visual issue, not after every tiny edit.
+- Consume an MCP result only once. Ignore automatic duplicate resends; do not repeat a mutation unless its previous outcome is known and a retry is necessary.
+- If a check fails, identify the cause and change the approach. After two equivalent attempts without new evidence, stop repeating that operation; use a different safe approach or report the blocker and complete independent work.
+- Provide concise progress updates during lengthy work; do not spend extended time silently rereading documentation or re-planning. Finish the requested objective, report what actually changed and was tested, and identify any remaining uncertainty. Do not declare success solely to end a loop.
 
 ## Blender 3.3 hard gate
 
-The project's Blender version is 3.3. Before any Blender code, UI automation, or script execution:
+The project's Blender version is 3.3. At the start of a Blender task involving code, UI automation, or script execution (reuse verified context during the same task):
 - Load `blender-33-compatibility`.
 - Read `BLENDER-3.3-COMPATIBILITY.md`.
 - Probe the actual running Blender version and API.

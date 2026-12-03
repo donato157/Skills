@@ -2,15 +2,21 @@
 
 ## 1. Global selection protocol
 
-For every task:
-1. Identify the domain: Roblox runtime/code, Roblox game design/production, Blender asset creation, or cross-engine design.
-2. Read the relevant skill descriptions in `SKILLS-CATALOG.md`.
-3. Select the smallest useful set: normally one primary skill plus 1–3 companions.
-4. Read each selected `SKILL.md` completely. Then read only the references required by that task.
-5. Do not load skills that own the same task. A design skill and an implementation skill may be paired because they do different jobs.
-6. Use only tools that actually exist in the current session. Translate instructions written for Claude/other agents to available tools; never invent MCP actions.
-7. For every Blender task, load `blender-33-compatibility` first and obey `BLENDER-3.3-COMPATIBILITY.md`.
-8. Briefly report selected skills and source editions. Do not claim a skill was used if its file was not read.
+A task is a single user objective, not each message, tool call, MCP result, screenshot, or implementation stage. Follow-up messages, tool results, automatic resends, and corrections that continue the same objective belong to the same task.
+
+1. At the start of a substantial technical or design task, consult the relevant sections of the router/catalog (reuse current context when already available). Select the smallest useful set, normally one primary skill and only indispensable companions. Do not load the entire library or a whole consolidated reference bundle.
+2. Read the selected SKILL.md files once, plus only necessary references. Record a compact working context: objective, selected skills, loaded references, relevant constraints, and next step. Briefly announce the selection once.
+3. Continue executing with that context through all steps, tool responses and user follow-ups. Do not restart preflight, reread unchanged skills, reselect skills, or repeat completed inspections merely because a new message arrived.
+4. Reopen only the relevant material when the objective/domain materially changes, a new capability is genuinely needed, instructions changed, essential context is unavailable, or a specific uncertainty cannot be resolved from the current context. Simple questions, status checks and minor corrections do not require a new preflight.
+5. Preserve safety and correctness: repeat a runtime probe if the session/file/version changes or evidence becomes stale; validate new APIs before using them. Do not skip necessary verification or invent results.
+
+### Execution and anti-loop rules
+
+- Inspect once, then act. Use actual tool results as evidence; never request another identical screenshot or scene query without a concrete new question or a change to verify.
+- Prefer meaningful work batches followed by targeted checks. Take screenshots at useful milestones or to diagnose a specific visual issue, not after every tiny edit.
+- Consume an MCP result only once. Ignore automatic duplicate resends; do not repeat a mutation unless its previous outcome is known and a retry is necessary.
+- If a check fails, identify the cause and change the approach. After two equivalent attempts without new evidence, stop repeating that operation; use a different safe approach or report the blocker and complete independent work.
+- Provide concise progress updates during lengthy work; do not spend extended time silently rereading documentation or re-planning. Finish the requested objective, report what actually changed and was tested, and identify any remaining uncertainty. Do not declare success solely to end a loop.
 
 ## 2. Source priority
 

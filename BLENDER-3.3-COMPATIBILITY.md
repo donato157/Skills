@@ -110,3 +110,7 @@ A successful probe does not prove a full script works. It only confirms that the
 - Blender 3.3 Python API — ShaderNodeBsdfPrincipled: https://docs.blender.org/api/3.3/bpy.types.ShaderNodeBsdfPrincipled.html
 - Blender 3.3 API change log: https://docs.blender.org/api/3.3/change_log.html
 - Blender 3.3 Manual — Principled BSDF: https://docs.blender.org/manual/en/3.3/render/shader_nodes/shader/principled.html
+- Blender 4.0 Release Notes — AgX was added in Blender 4.0: https://developer.blender.org/docs/release_notes/4.0/color_management/
+- Blender 4.2 Release Notes — Khronos PBR Neutral was added in Blender 4.2: https://developer.blender.org/docs/release_notes/4.2/rendering/
+- Blender 3.3 Python API — shader node type list: https://docs.blender.org/api/3.3/bpy.types.ShaderNode.html
+- Blender 3.3 Python API — Curves operators: https://docs.blender.org/api/3.3/bpy.ops.curves.html

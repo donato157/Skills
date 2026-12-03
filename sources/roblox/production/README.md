@@ -69,7 +69,7 @@ Each subfolder contains one `SKILL.md`. Claude Code discovers the skills automat
 
 ## ⚠️ Required first step: run `setup-roblox-skills` in every project
 
-**Before anything else — and once per game project — run [`setup-roblox-skills`](setup-roblox-skills/SKILL.md).**
+**Before anything else — and once per game project — run [`setup-roblox-skills`](../../../codex/optional/claude-only/setup-roblox-skills/SKILL.md).**
 
 ```
 setup-roblox-skills
@@ -171,7 +171,7 @@ All 40 skills, grouped by phase of the **Roblox game development lifecycle (GDLC
 
 | Skill | What it does |
 |-------|--------------|
-| [`setup-roblox-skills`](setup-roblox-skills/SKILL.md) | Injects a `## Roblox Skills` block into your project's `CLAUDE.md` — the lifecycle map, every skill's purpose/use-case/triggers, and next-step routing. Run once per game project. |
+| [`setup-roblox-skills`](../../../codex/optional/claude-only/setup-roblox-skills/SKILL.md) | Injects a `## Roblox Skills` block into your project's `CLAUDE.md` — the lifecycle map, every skill's purpose/use-case/triggers, and next-step routing. Run once per game project. |
 | [`roblox-to-prd`](roblox-to-prd/SKILL.md) | Turns a chosen concept into a short, buildable game design brief (PRD). |
 | [`roblox-to-issues`](roblox-to-issues/SKILL.md) | Breaks a PRD into small, independently **playtestable vertical slices** — the fix for "build the whole game at once and everything's broken." |
 | [`roblox-triage`](roblox-triage/SKILL.md) | Moves slices and bugs through a state machine so only fully-specified, playtestable work gets built. |
@@ -218,7 +218,7 @@ Start broad, then go deep. The **`roblox-game-development-lifecycle`** skill act
 
 **Two things keep the AI on track:**
 
-1. **Setup once.** Run [`setup-roblox-skills`](setup-roblox-skills/SKILL.md) in your game project. It writes a routing block into `CLAUDE.md` so every skill knows the lifecycle, its neighbors, and **ends by telling you which skill to run next** — each skill also carries a `## Next` tip for this.
+1. **Setup once.** Run [`setup-roblox-skills`](../../../codex/optional/claude-only/setup-roblox-skills/SKILL.md) in your game project. It writes a routing block into `CLAUDE.md` so every skill knows the lifecycle, its neighbors, and **ends by telling you which skill to run next** — each skill also carries a `## Next` tip for this.
 2. **Build in vertical slices.** Instead of generating an entire game in one pass, go **concept → [`roblox-to-prd`](roblox-to-prd/SKILL.md) → [`roblox-to-issues`](roblox-to-issues/SKILL.md) → [`roblox-triage`](roblox-triage/SKILL.md) → build one slice → playtest → repeat.** Each slice cuts through client, server, remotes, data, and UI for one small player-facing capability that you can verify in Studio on its own.
 
 > **Git tracks planning, not code.** Your game's Luau and instances live in the **Roblox cloud experience** and are edited through Studio MCP — they are never committed to Git. The tracker (GitHub issues or a local `roadmap/` folder) holds only planning artifacts: the roadmap, PRDs, slices, and UI design briefs.

@@ -25,4 +25,4 @@ Biblioteca privada de referência para o desenvolvimento do jogo multiplayer de 
 | [licenses](licenses) | Licenças e atribuições das fontes. |
 | [tools](tools) | Ferramentas de inspeção e compatibilidade. |
 
-A edição original dos pacotes foi preservada. Apenas duplicatas comprovadas foram removidas, com seus conteúdos equivalentes mantidos na localização canônica. As fontes originais não substituem as regras do projeto. O instalador do Codex depende da pasta curada `codex/.agents/skills/`; consulte o status antes de usar.
+A edição original dos pacotes foi preservada. Apenas duplicatas comprovadas foram removidas, com seus conteúdos equivalentes mantidos na localização canônica. As fontes originais não substituem as regras do projeto. A pasta curada `codex/.agents/skills/` contém as 114 skills do projeto, incluindo adaptadores Blender 3.3. O instalador está disponível em `codex/install.ps1`; consulte o status e não execute scripts upstream de Blender 5.x diretamente em 3.3.

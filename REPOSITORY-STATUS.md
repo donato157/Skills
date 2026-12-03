@@ -1,32 +1,31 @@
 # Estado da biblioteca no GitHub
 
-Inventário realizado em 03/12/2026 sobre a base `91d3acc4df392e5716af927e55393ed278d82962` (uploads em andamento).
+Inventário atualizado em 03/12/2026. A biblioteca integrada v1.0 foi comparada com o ZIP original e completada.
 
-| Categoria | SKILL.md disponíveis nesta base |
+| Categoria | Skills distintas |
 | --- | ---: |
 | Roblox técnico | 23 |
 | Roblox produção | 39 |
 | Roblox setup opcional (Claude) | 1 |
-| Blender especialista — originais 5.2+/5.3 | 28 |
-| Blender workflows adicionais — originais | 5 |
+| Blender especialista, originais 5.2+/5.3 | 28 |
+| Blender workflows adicionais | 5 |
 | GameDev cross-engine | 16 |
-| Total distinto | 112 |
+| Skills personalizadas do projeto | 3 |
+| Total distinto (incluindo Claude opcional) | 115 |
 
-A edição Assistant contém 23 documentos adicionais de consulta, não 23 skills novas. O catálogo e a auditoria anteriores descrevem a biblioteca integrada planejada (114 pastas curadas); não devem ser confundidos com os arquivos realmente enviados ao GitHub.
+- 114 pastas curadas em `codex/.agents/skills/` (332 arquivos).
+- 112 pastas distintas nos pacotes-fonte e opcional; 23 documentos Assistant de consulta, não skills adicionais.
+- 683 arquivos após a organização; o ZIP original tinha 686. Seis arquivos duplicados de setup Claude foram preservados em `codex/optional/claude-only/setup-roblox-skills/` e o AGENTS original de Blender foi renomeado para `UPSTREAM-AGENTS.md`. Três novos documentos foram adicionados: AGENTS de projeto, status e checklist de upload.
+- Todos os arquivos de origem necessários identificados no ZIP estão presentes ou preservados em local equivalente. As cópias curadas do Codex são intencionais e separadas das fontes.
 
-## Pendências de upload e validação
+## Compatibilidade e testes
 
-- As 28 skills especialistas do Blender foram localizadas; a completude de cada referência, script e asset ainda deve ser conferida.
-- A pasta curada `codex/.agents/skills/`, incluindo os adaptadores Blender 3.3 e as três skills personalizadas, ainda não foi localizada. Não execute o instalador antes de enviá-la.
-- O pacote Blender original declara 5.2 LTS+ e 5.3. Nenhum script foi portado ou executado no Blender 3.3 durante esta organização. Consulte o guia de compatibilidade e faça um teste real antes de executar código.
-- O pacote Blender pode ainda não incluir todos os assets, referências e ferramentas upstream; não declarar instalação completa com base apenas no número de SKILL.md.
+O pacote Blender original exige 5.2 LTS+ (verificado pelo autor em 5.3); os adaptadores do projeto impõem as regras de Blender 3.3. Nenhum código do Blender foi portado ou executado no Blender 3.3 durante a organização da biblioteca. Use `BLENDER-3.3-COMPATIBILITY.md` antes de qualquer execução, e valide o runtime real. A presença das skills não prova que cada script funciona na versão alvo.
 
-## Duplicidades tratadas
+O instalador `codex/install.ps1` agora possui a pasta que espera; a execução do instalador e o carregamento das skills em um projeto real não foram testados nesta organização.
 
-- `skills/roblox-game-systems/SKILL.md`: conteúdo equivalente (diferença apenas na quebra de linha final); a versão canônica em `sources/roblox/technical/skills/roblox-game-systems/` contém as referências.
-- `production/setup-roblox-skills/`: seis arquivos idênticos aos do pacote opcional, mantidos em `codex/optional/claude-only/setup-roblox-skills/`. Links diretos no README de produção foram atualizados.
-- Documentos consolidados em `CHATGPT-SOURCES/` e licenças junto às respectivas fontes foram preservados de propósito, embora parte do conteúdo se repita.
+## Duplicidades e estrutura
 
-## Validação
-
-Organização por arquivos e caminhos, sem alterar a lógica das skills ou testar Roblox/Blender. O Git mantém a versão anterior de todos os arquivos no histórico.
+- A versão canônica de `roblox-game-systems` está em `sources/roblox/technical/skills/roblox-game-systems/` (com referências completas); a cópia curada Codex é intencional.
+- Os seis arquivos de setup Claude são mantidos em `codex/optional/claude-only/`, fora da descoberta ativa.
+- Documentos consolidados, licenças upstream e cópias curadas foram preservados por finalidade. Não carregar simultaneamente fontes equivalentes como skills distintas.

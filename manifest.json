@@ -1,0 +1,31 @@
+{
+  "name": "Roblox-Blender-Integrated-Skills-Library",
+  "version": "1.0.0",
+  "project_target": {
+    "game_engine": "Roblox",
+    "asset_authoring": "Blender 3.3"
+  },
+  "counts": {
+    "roblox_technical": 23,
+    "roblox_production_active": 39,
+    "roblox_production_claude_only": 1,
+    "blender_specialist": 28,
+    "blender_agent_workflows": 5,
+    "cross_engine_disciplines": 14,
+    "cross_engine_workflows": 2,
+    "custom_project_skills": 3,
+    "active_codex_skill_folders": 114,
+    "roblox_assistant_alternate_reference_docs": 23
+  },
+  "blender_upstream_requirement": "Blender 5.2 LTS+ (verified on 5.3); scripts not ported to Blender 3.3",
+  "chatgpt_project_sources": [
+    "SKILLS-ROUTER.md",
+    "SKILLS-CATALOG.md",
+    "BLENDER-3.3-COMPATIBILITY.md",
+    "ROBLOX-SKILLS-REFERENCE.md",
+    "BLENDER-SKILLS-REFERENCE.md",
+    "GAMEDEV-GENERAL-REFERENCE.md",
+    "SOURCE-PROVENANCE.md",
+    "AUDIT-REPORT.md"
+  ]
+}

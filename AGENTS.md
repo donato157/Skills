@@ -43,4 +43,4 @@ This is a multiplayer Roblox superhero combat game. Blender is used for 3D asset
 
 ## Repository source locations
 
-Read `README.md` and `REPOSITORY-STATUS.md` to locate actual source files. The project router and catalog describe the complete planned library; an individual adapted skill may still be missing. In that case use the source for methodology only and apply `BLENDER-3.3-COMPATIBILITY.md` directly. Never execute raw Blender 5.x scripts in Blender 3.3. The upstream AGENTS document in the Blender source folder is retained as reference, not as project instructions.
+Read `README.md` and `REPOSITORY-STATUS.md` to locate actual source files. The project router and catalog describe the complete curated library. Use the adapted skill in `codex/.agents/skills/` for project tasks; use upstream source only for methodology and apply `BLENDER-3.3-COMPATIBILITY.md` directly. Never execute raw Blender 5.x scripts in Blender 3.3. The upstream AGENTS document in the Blender source folder is retained as reference, not as project instructions.

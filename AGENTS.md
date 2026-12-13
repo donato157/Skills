@@ -1,5 +1,9 @@
 # Project-wide agent instructions — Roblox + Blender
 
+## Library entry point
+
+When working from this repository, start with `README.md` for the usage guide and directory map. Use `SKILLS-ROUTER.md` and `SKILLS-CATALOG.md` to select the relevant curated `codex/.agents/skills/<skill-name>/SKILL.md` files. Do not treat the reference copies in `sources/` or `CHATGPT-SOURCES/` as additional active skills. For a project installed through `codex/install.ps1`, use the project's installed `.agents/skills/` and local instruction files instead.
+
 ## Task-scoped skill selection and execution discipline
 
 A task is a single user objective, not each message, tool call, MCP result, screenshot, or implementation stage. Follow-up messages, tool results, automatic resends, and corrections that continue the same objective belong to the same task.

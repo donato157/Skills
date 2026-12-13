@@ -29,3 +29,11 @@ O instalador `codex/install.ps1` agora possui a pasta que espera; a execução d
 - A versão canônica de `roblox-game-systems` está em `sources/roblox/technical/skills/roblox-game-systems/` (com referências completas); a cópia curada Codex é intencional.
 - Os seis arquivos de setup Claude são mantidos em `codex/optional/claude-only/`, fora da descoberta ativa.
 - Documentos consolidados, licenças upstream e cópias curadas foram preservados por finalidade. Não carregar simultaneamente fontes equivalentes como skills distintas.
+
+
+## Atualização da documentação pública — 13/12/2026
+
+- Conferência da árvore Git: 114 arquivos `SKILL.md` instaláveis em `codex/.agents/skills/` e 683 arquivos antes desta atualização.
+- README reorganizado para consulta direta no Codex, instalação opcional e orientação em português e inglês.
+- Licença MIT do pacote técnico EL4CTEO Roblox recuperada do repositório upstream e adicionada em `licenses/LICENSE-EL4CTEO-ROBLOX.txt` (684 arquivos após a inclusão).
+- Nenhuma pasta de skill foi movida ou removida. A validação prática do instalador e dos runtimes permanece pendente.
